@@ -1,6 +1,6 @@
-# Randevu Takip Sistemi — noname
+# Randevu Takip Sistemi
 
-**noname** Demo Center ve müşteri ağırlama süreçleri için geliştirilmiş; rol tabanlı takvim planlama, otomatik Outlook/`.ics` takvim davetiyeleri, toplantı sonucu/satış takibi ve kurumsal verimlilik raporlaması sunan uçtan uca web uygulaması.
+Toplantı Odası Rezervasyonu ve müşteri ağırlama süreçleri için geliştirilmiş; rol tabanlı takvim planlama, otomatik Outlook/`.ics` takvim davetiyeleri, toplantı sonucu/satış takibi ve kurumsal verimlilik raporlaması sunan uçtan uca web uygulaması.
 
 > *Bu depo projenin tanıtım ve mimari özetini içerir. Kaynak kodları özel (private) depoda barındırılmaktadır.*
 
@@ -8,7 +8,7 @@
 
 ## Projenin Amacı
 
-Kurumsal demo merkezlerinde yapılan müşteri, partner ve distribütör toplantılarının tek bir merkezden çakışmasız şekilde planlanmasını sağlamak; ikram, katılımcı ve ev sahibi yetkili koordinasyonunu otomatikleştirmek ve toplantı sonrası satış/pipeline verimliliğini ölçülebilir hale getirmektir.
+Kurumsal demo merkezlerinde/toplantı salonlarında yapılan müşteri, partner ve distribütör toplantılarının tek bir merkezden çakışmasız şekilde planlanmasını sağlamak; ikram, katılımcı ve ev sahibi yetkili koordinasyonunu otomatikleştirmek ve toplantı sonrası satış/pipeline verimliliğini ölçülebilir hale getirmektir.
 
 ---
 
@@ -21,7 +21,7 @@ Kurumsal demo merkezlerinde yapılan müşteri, partner ve distribütör toplant
 
 ### 2. Rol Tabanlı Erişim Kontrolü (RBAC)
 - **Süper Admin:** Sistem geneli yönetim, ekip ve müşteri/partner hesaplarının yönetimi, tüm rapor ve istatistiklere tam erişim.
-- **noname Çalışanı (Staff):** Tüm randevu detaylarını görüntüleme, toplantı sonucu ve satış hacmi girme, opsiyonel admin yetkisi ile müşteri hesabı tanımlama.
+- **Firma Çalışanı (Staff):** Tüm randevu detaylarını görüntüleme, toplantı sonucu ve satış hacmi girme, opsiyonel admin yetkisi ile müşteri hesabı tanımlama.
 - **Müşteri / Partner / Distribütör:** KVKK onayı ile randevu talebi oluşturma, kendi randevularını takip etme ve süre sınırı dahilinde iptal etme.
 
 ### 3. Otomatik E-posta ve `.ics` Takvim Davetiyeleri
@@ -52,13 +52,9 @@ Kurumsal demo merkezlerinde yapılan müşteri, partner ve distribütör toplant
 
 ## Ekran Görüntüleri
 
-<!-- Public repoya ekran görüntüsü eklemek isterseniz aşağıdaki alanları kullanabilirsiniz -->
-> *Ekran görüntüleri yakında eklenecektir.*
-<!--
-![Giriş Ekranı](screenshots/login.png)
-![Takvim ve Randevu Yönetimi](screenshots/calendar.png)
-![Verimlilik Raporu](screenshots/report.png)
--->
+![Takvim Ekranı](screenshots/takvim.png)
+![Randevu Yönetimi](screenshots/randevu-kayit.png)
+![Verimlilik Raporu](screenshots/raporlar.png)
 
 ---
 
